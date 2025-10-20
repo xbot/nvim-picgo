@@ -14,7 +14,7 @@ local sync_lock = false
 local random_filename = ""
 
 local stop_jobs_message = {
-    "%[PicGo WARN%]: can't get",
+    -- "%[PicGo WARN%]: can't get",
     -- Well, I did forget the full command for these 2 strings, but this will also match
     -- just doesn't look pretty ..
     "%[PicGo ERROR%]",
